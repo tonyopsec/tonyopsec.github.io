@@ -1,0 +1,30 @@
+baseURL: https://tonyopsec.github.io/
+locale: en-us
+title: Anthony Hansen
+theme: PaperMod
+enableRobotsTXT: true
+params:
+  defaultTheme: dark
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  homeInfoParams:
+    Title: Anthony Hansen
+    Content: Security analyst in training. Building SOC labs, detections and offensive security projects on my own gear, on the way to red teaming.
+  socialIcons:
+    - name: github
+      url: https://github.com/tonyopsec
+menu:
+  main:
+    - name: About
+      url: /about/
+      weight: 1
+    - name: Projects
+      url: /projects/
+      weight: 2
+    - name: Writeups
+      url: /posts/
+      weight: 3
+    - name: Ethics
+      url: /ethics/
+      weight: 4
+

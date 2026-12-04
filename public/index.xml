@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Anthony Hansen</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Anthony Hansen</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why I&#39;m Building 20 Security Projects</title>
+      <link>http://localhost:1313/posts/why-20-projects/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/why-20-projects/</guid>
+      <description>&lt;p&gt;Certifications and coursework teach the concepts. Projects prove you can use them.&lt;/p&gt;
+&lt;p&gt;Over the next year I&amp;rsquo;m building 20 hands-on security projects, from a home SOC with Wazuh and Suricata to detection rules, malware analysis, cloud security and Active Directory attack-and-defend. I&amp;rsquo;m doing it alongside the Correlation One Information Security Analyst program, which starts in January 2027.&lt;/p&gt;
+&lt;h2 id=&#34;the-plan&#34;&gt;The plan&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Foundation (now → January):&lt;/strong&gt; this site, a home SIEM, phishing and PCAP analysis, and my first Sigma rule.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;During the program:&lt;/strong&gt; detection-as-code, GRC, LLM red-teaming, incident response, then cloud and identity security.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;After:&lt;/strong&gt; malware reverse engineering, Active Directory, honeypots, SOAR, threat intel and my own tools.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;the-rules&#34;&gt;The rules&lt;/h2&gt;
+&lt;p&gt;Every lab runs on hardware I own, in isolated networks, against targets I&amp;rsquo;m authorized to test. Each project gets a repo and a writeup here: what I built, what broke, and what I learned.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;m Anthony Hansen, a security analyst in training.&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;m enrolled in the Amazon / Correlation One Information Security Analyst program (Cohort 13, 2027), and I build and break things in my own home lab: a Debian server running a KVM attack lab, and an encrypted Arch Linux workstation.&lt;/p&gt;
+&lt;p&gt;My focus right now is detection and SOC work: SIEM, detection rules, log and traffic analysis. Longer term I&amp;rsquo;m working toward red teaming. I believe the best attackers understand exactly how they get caught.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lab Ethics</title>
+      <link>http://localhost:1313/ethics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/ethics/</guid>
+      <description>&lt;ul&gt;
+&lt;li&gt;I only test systems I own or have explicit written permission to test.&lt;/li&gt;
+&lt;li&gt;Malware and attack tools run in isolated, host-only virtual machines with no access to my real network.&lt;/li&gt;
+&lt;li&gt;Cloud labs run in my own accounts with billing alerts.&lt;/li&gt;
+&lt;li&gt;Bug bounty work stays strictly inside each program&amp;rsquo;s published scope, and findings go through responsible disclosure.&lt;/li&gt;
+&lt;li&gt;Writeups never include real IP addresses, credentials, or anyone&amp;rsquo;s personal data.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Projects</title>
+      <link>http://localhost:1313/projects/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/</guid>
+      <description>&lt;p&gt;My portfolio roadmap: 20 hands-on projects across detection, analysis, cloud, GRC and offensive security. Each one links to its repo and writeup once it&amp;rsquo;s done.&lt;/p&gt;
+&lt;h2 id=&#34;in-progress&#34;&gt;In progress&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Home SOC lab&lt;/strong&gt; — Wazuh, Suricata, pfSense and Sysmon in an isolated KVM network&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sigma detection rule&lt;/strong&gt; — contributing a rule to SigmaHQ&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Phishing email analysis&lt;/strong&gt; — header and payload investigations&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PCAP / C2 traffic analysis&lt;/strong&gt; — real malware traffic exercises in Wireshark&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;planned&#34;&gt;Planned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Detection-as-Code (rules in Git + CI/CD)&lt;/li&gt;
+&lt;li&gt;GRC gap assessment against NIST CSF 2.0&lt;/li&gt;
+&lt;li&gt;LLM prompt-injection testing with garak (local models only)&lt;/li&gt;
+&lt;li&gt;Incident response playbook + tabletop exercise&lt;/li&gt;
+&lt;li&gt;Cloud misconfiguration hunt (Prowler / ScoutSuite)&lt;/li&gt;
+&lt;li&gt;Least-privilege IAM design&lt;/li&gt;
+&lt;li&gt;OAuth consent-phishing detection in Entra ID&lt;/li&gt;
+&lt;li&gt;Malware reverse engineering → YARA / Sigma rules&lt;/li&gt;
+&lt;li&gt;Active Directory attack-and-defend (GOAD)&lt;/li&gt;
+&lt;li&gt;Building my own security tool and vulnerability scanner&lt;/li&gt;
+&lt;li&gt;Honeypot + dashboard (Cowrie)&lt;/li&gt;
+&lt;li&gt;SOAR automation playbook&lt;/li&gt;
+&lt;li&gt;STIX/TAXII threat-intel automation&lt;/li&gt;
+&lt;li&gt;Responsible disclosure&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

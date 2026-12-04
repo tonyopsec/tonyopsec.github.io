@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Roadmap on Anthony Hansen</title>
+    <link>http://localhost:1313/tags/roadmap/</link>
+    <description>Recent content in Roadmap on Anthony Hansen</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/roadmap/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why I&#39;m Building 20 Security Projects</title>
+      <link>http://localhost:1313/posts/why-20-projects/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/why-20-projects/</guid>
+      <description>&lt;p&gt;Certifications and coursework teach the concepts. Projects prove you can use them.&lt;/p&gt;
+&lt;p&gt;Over the next year I&amp;rsquo;m building 20 hands-on security projects, from a home SOC with Wazuh and Suricata to detection rules, malware analysis, cloud security and Active Directory attack-and-defend. I&amp;rsquo;m doing it alongside the Correlation One Information Security Analyst program, which starts in January 2027.&lt;/p&gt;
+&lt;h2 id=&#34;the-plan&#34;&gt;The plan&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Foundation (now → January):&lt;/strong&gt; this site, a home SIEM, phishing and PCAP analysis, and my first Sigma rule.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;During the program:&lt;/strong&gt; detection-as-code, GRC, LLM red-teaming, incident response, then cloud and identity security.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;After:&lt;/strong&gt; malware reverse engineering, Active Directory, honeypots, SOAR, threat intel and my own tools.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;the-rules&#34;&gt;The rules&lt;/h2&gt;
+&lt;p&gt;Every lab runs on hardware I own, in isolated networks, against targets I&amp;rsquo;m authorized to test. Each project gets a repo and a writeup here: what I built, what broke, and what I learned.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
