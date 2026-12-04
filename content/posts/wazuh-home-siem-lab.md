@@ -31,6 +31,11 @@ Stand up a working SIEM on my own hardware, enroll an endpoint, and prove it cat
 
 | Simulation | What I did | What Wazuh caught | MITRE ATT&CK |
 |---|---|---|---|
+| Failed privilege escalation | 3 wrong `sudo` passwords on the endpoint | Authentication failure alerts | T1110.001 Password Guessing, T1548.003 Sudo and Sudo Caching |
+| SSH brute force | Hydra with a small wordlist against the SIEM server's SSH | A burst of SSH auth failures | T1110.001 Password Guessing, T1021.004 SSH |
+| Config tampering | Appended a line to `/etc/hosts` | FIM checksum-changed alert, with the diff | T1565.001 Stored Data Manipulation |
+| Suspicious download | Dropped the EICAR test file into a watched `/tmp` | FIM "file added" alert | T1105 Ingress Tool Transfer (simulated) |
+
 ![Threat Hunting showing failed sudo authentication alerts](/images/wazuh/sudo-fail.png)
 
 ![SSH brute force alerts mapped to Password Guessing and SSH](/images/wazuh/ssh-bruteforce.png)
@@ -38,12 +43,15 @@ Stand up a working SIEM on my own hardware, enroll an endpoint, and prove it cat
 ![File Integrity Monitoring dashboard with file change events](/images/wazuh/fim.png)
 
 ![Threat Hunting showing Stored Data Manipulation from the /etc/hosts change](/images/wazuh/hosts-tamper.png)
+
 *(Screenshots: blurred and metadata-stripped.)*
 
 ## What didn't work, and why
 
 The Malware Detection module stayed empty for EICAR. Wazuh doesn't scan files itself: it relies on an antivirus such as ClamAV, on YARA, or on a VirusTotal integration to report them. Kali has none of those by default. I covered the behavior with FIM instead. Adding ClamAV or YARA is the next step.
- ![Malware Detection module with no events, since no AV or YARA is set up](/images/wazuh/malware-empty.png) 
+
+![Malware Detection module with no events, since no AV or YARA is set up](/images/wazuh/malware-empty.png)
+
 ## What I learned
 
 - A SIEM is only as good as its data sources and tuning. The defaults missed things until I configured them.
