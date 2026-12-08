@@ -13,6 +13,8 @@ params:
   socialIcons:
     - name: github
       url: https://github.com/tonyopsec
+    - name: email
+      url: mailto:tonyhansen22@protonmail.com
 menu:
   main:
     - name: About
@@ -24,7 +26,9 @@ menu:
     - name: Writeups
       url: /posts/
       weight: 3
+    - name: Services
+      url: /services/
+      weight: 4
     - name: Ethics
       url: /ethics/
-      weight: 4
-
+      weight: 5
