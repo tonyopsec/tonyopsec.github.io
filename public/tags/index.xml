@@ -6,13 +6,174 @@
     <description>Recent content in Tags on Anthony Hansen</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Homelab</title>
       <link>http://localhost:1313/tags/homelab/</link>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/homelab/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Metasploit</title>
+      <link>http://localhost:1313/tags/metasploit/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/metasploit/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Nmap</title>
+      <link>http://localhost:1313/tags/nmap/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/nmap/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Offensive-Security</title>
+      <link>http://localhost:1313/tags/offensive-security/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/offensive-security/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Penetration-Testing</title>
+      <link>http://localhost:1313/tags/penetration-testing/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/penetration-testing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Red-Team</title>
+      <link>http://localhost:1313/tags/red-team/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/red-team/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Blue-Team</title>
+      <link>http://localhost:1313/tags/blue-team/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/blue-team/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>C2</title>
+      <link>http://localhost:1313/tags/c2/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/c2/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Chainsaw</title>
+      <link>http://localhost:1313/tags/chainsaw/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/chainsaw/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Clickfix</title>
+      <link>http://localhost:1313/tags/clickfix/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/clickfix/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Detection-Engineering</title>
+      <link>http://localhost:1313/tags/detection-engineering/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/detection-engineering/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Network-Forensics</title>
+      <link>http://localhost:1313/tags/network-forensics/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/network-forensics/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pcap</title>
+      <link>http://localhost:1313/tags/pcap/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/pcap/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sigma</title>
+      <link>http://localhost:1313/tags/sigma/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/sigma/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sigmahq</title>
+      <link>http://localhost:1313/tags/sigmahq/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/sigmahq/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Soc</title>
+      <link>http://localhost:1313/tags/soc/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/soc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Suricata</title>
+      <link>http://localhost:1313/tags/suricata/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/suricata/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sysmon</title>
+      <link>http://localhost:1313/tags/sysmon/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/sysmon/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Windows</title>
+      <link>http://localhost:1313/tags/windows/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/windows/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wireshark</title>
+      <link>http://localhost:1313/tags/wireshark/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/wireshark/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Email-Analysis</title>
+      <link>http://localhost:1313/tags/email-analysis/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/email-analysis/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Phishing</title>
+      <link>http://localhost:1313/tags/phishing/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/phishing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Threat-Intel</title>
+      <link>http://localhost:1313/tags/threat-intel/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/threat-intel/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Detection</title>
+      <link>http://localhost:1313/tags/detection/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/detection/</guid>
       <description></description>
     </item>
     <item>
@@ -20,6 +181,20 @@
       <link>http://localhost:1313/tags/roadmap/</link>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/roadmap/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Siem</title>
+      <link>http://localhost:1313/tags/siem/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/siem/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wazuh</title>
+      <link>http://localhost:1313/tags/wazuh/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/wazuh/</guid>
       <description></description>
     </item>
   </channel>

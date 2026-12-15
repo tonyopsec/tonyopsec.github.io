@@ -6,8 +6,57 @@
     <description>Recent content on Anthony Hansen</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Owning Metasploitable2: Three Roads to Root</title>
+      <link>http://localhost:1313/posts/metasploitable2-exploitation/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/metasploitable2-exploitation/</guid>
+      <description>Recon to root on Metasploitable2 in an isolated KVM lab: a full nmap service scan, then three independent root compromises through vsftpd, Samba and UnrealIRCd, with impact and remediation for each.</description>
+    </item>
+    <item>
+      <title>My First SigmaHQ Rule: Detecting the ClickFix curl-Piped-to-cmd Stager</title>
+      <link>http://localhost:1313/posts/sigma-clickfix-curl-pipe-cmd/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/sigma-clickfix-curl-pipe-cmd/</guid>
+      <description>I wrote a Sigma rule for the ClickFix stager that pipes curl straight into cmd, tested it in an isolated Windows 11 VM with Sysmon, checked it against SigmaHQ&amp;rsquo;s own CI checks, and submitted it as a pull request. It is open and awaiting review.</description>
+    </item>
+    <item>
+      <title>PCAP Analysis: Tracing a Kongtuke ClickFix Infection from Kerberos Hostnames to C2 Beacons and a 4.4 MB Upload</title>
+      <link>http://localhost:1313/posts/pcap-clickfix-kongtuke/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/pcap-clickfix-kongtuke/</guid>
+      <description>Part 3 of my PCAP analysis series: identifying the infected host and user when the usual name sources came up empty, following a ClickFix info-stealer through a 10-second beacon, a 4.4 MB upload and rotating backup C2 domains, and testing three Suricata rules against the capture.</description>
+    </item>
+    <item>
+      <title>PCAP Analysis: Tracking an EXE Download to CNCmachineRMS RAT C2, Then Detecting It with Suricata</title>
+      <link>http://localhost:1313/posts/pcap-rat-natureforce/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/pcap-rat-natureforce/</guid>
+      <description>Part 2 of my PCAP analysis series: identifying the infected host and user, hashing the delivered EXE, reading an encrypted RAT session that I first mistook for data theft, and testing three Suricata rules against the capture.</description>
+    </item>
+    <item>
+      <title>PCAP Analysis: Hunting a NetSupport RAT in Wireshark, Then Detecting It with Suricata</title>
+      <link>http://localhost:1313/posts/pcap-netsupport-rat-lucky-turkey/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/pcap-netsupport-rat-lucky-turkey/</guid>
+      <description>Working a real malware traffic exercise end to end: identifying the infected host, the user, and the C2 channel of a NetSupport RAT, then writing and testing a Suricata rule against the capture.</description>
+    </item>
+    <item>
+      <title>Phishing Email Analysis: Three Real Samples, Headers to Verdict</title>
+      <link>http://localhost:1313/posts/phishing-email-analysis/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/phishing-email-analysis/</guid>
+      <description>Triaging three real phishing emails from a public honeypot corpus: header forensics, SPF/DKIM/DMARC, URL analysis, IOCs, and MITRE ATT&amp;amp;CK mapping.</description>
+    </item>
+    <item>
+      <title>Building a Home SIEM Lab with Wazuh</title>
+      <link>http://localhost:1313/posts/wazuh-home-siem-lab/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/wazuh-home-siem-lab/</guid>
+      <description>Deploying Wazuh 4.14 on a KVM lab, enrolling a Linux endpoint, and validating detections for brute force, privilege abuse and file tampering.</description>
+    </item>
     <item>
       <title>Why I&#39;m Building 20 Security Projects</title>
       <link>http://localhost:1313/posts/why-20-projects/</link>
@@ -76,6 +125,13 @@
 &lt;li&gt;STIX/TAXII threat-intel automation&lt;/li&gt;
 &lt;li&gt;Responsible disclosure&lt;/li&gt;
 &lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Services</title>
+      <link>http://localhost:1313/services/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/services/</guid>
+      <description>Security, home lab, OSINT, and web services by Anthony Hansen.</description>
     </item>
   </channel>
 </rss>

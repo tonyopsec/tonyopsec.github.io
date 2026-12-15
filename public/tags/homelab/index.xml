@@ -6,8 +6,22 @@
     <description>Recent content in Homelab on Anthony Hansen</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/homelab/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Owning Metasploitable2: Three Roads to Root</title>
+      <link>http://localhost:1313/posts/metasploitable2-exploitation/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/metasploitable2-exploitation/</guid>
+      <description>Recon to root on Metasploitable2 in an isolated KVM lab: a full nmap service scan, then three independent root compromises through vsftpd, Samba and UnrealIRCd, with impact and remediation for each.</description>
+    </item>
+    <item>
+      <title>Building a Home SIEM Lab with Wazuh</title>
+      <link>http://localhost:1313/posts/wazuh-home-siem-lab/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/wazuh-home-siem-lab/</guid>
+      <description>Deploying Wazuh 4.14 on a KVM lab, enrolling a Linux endpoint, and validating detections for brute force, privilege abuse and file tampering.</description>
+    </item>
     <item>
       <title>Why I&#39;m Building 20 Security Projects</title>
       <link>http://localhost:1313/posts/why-20-projects/</link>
